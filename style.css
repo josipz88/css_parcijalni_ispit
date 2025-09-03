@@ -1,0 +1,106 @@
+/*
+Background image
+*/
+body{
+    margin: 0;
+}
+
+.wrapper{
+    margin: 200px auto;
+    display: flex;
+    width: 100%;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    position: absolute;
+}
+
+.background-image{
+    position: fixed;
+    object-fit: cover;
+    width: 100%;
+    height: auto;
+}
+
+
+/*
+
+Containers
+
+*/
+
+.border{
+    border-color: white;
+    border-style: solid;
+    border-width: 3px;
+}
+
+.size{
+    width: 200px;
+    height: 200px;
+}
+
+.content{
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.background-color-1,
+.background-color-2,
+.background-color-3{
+    opacity: 75%;
+}
+
+.background-color-1{
+    background-color: rgb(34, 34, 34);
+}
+.background-color-2{
+    background-color: rgb(166, 56, 1);
+}
+.background-color-3{
+    background-color: rgb(151, 101, 30);
+}
+
+.text{
+    color: white;
+    opacity: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 70px;
+    font-weight: 700;
+}
+
+/*
+
+Animations
+
+*/
+
+@keyframes fall-in {
+    0% {
+        opacity: 0;
+        transform: translateY(-200px);
+    }
+
+    100% {
+        opacity: 0.75;
+        transform: translateY(0px);
+    }
+}
+
+.fall-in{
+    animation-name: fall-in;
+    animation-duration:  1.5s;
+    animation-fill-mode: both;
+}
+
+.fall-in:nth-child(1) {
+  animation-delay: 0s;
+}
+.fall-in:nth-child(2) {
+  animation-delay: 1.5s;
+}
+.fall-in:nth-child(3) {
+  animation-delay: 3s;
+}
